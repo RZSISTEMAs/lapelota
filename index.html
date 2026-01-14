@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <title>Gestão de Pelada PRO - v2.0</title>
     
     <!-- Libraries -->
@@ -70,7 +70,7 @@
     <!-- Overlay Escuro -->
     <div class="fixed inset-0 bg-gray-950/90 backdrop-blur-sm pointer-events-none z-[-1]"></div>
 
-    <div id="app" v-cloak class="flex flex-col min-h-screen w-full p-3 gap-3 max-w-[1800px] mx-auto z-10 pb-10">
+    <div id="app" v-cloak class="flex flex-col min-h-screen w-full p-3 gap-3 max-w-[1800px] mx-auto z-10 pb-[env(safe-area-inset-bottom)] md:pb-10">
         
         <!-- HEADER -->
         <header class="glass rounded-xl p-3 flex-shrink-0 flex justify-between items-center shadow-lg shadow-black/20">
@@ -200,7 +200,7 @@
 
                         <!-- Timer Central -->
                         <div class="flex flex-col items-center pt-2">
-                            <div class="text-6xl font-digital font-bold tracking-widest mb-2 transition-all duration-300" 
+                            <div class="text-5xl md:text-6xl font-digital font-bold tracking-widest mb-2 transition-all duration-300" 
                                  :class="match.timeLeft < 60 && match.timeLeft > 0 ? 'text-red-500 timer-warning' : 'text-white drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]'">
                                 {{ formattedTime }}
                             </div>
