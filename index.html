@@ -65,12 +65,12 @@
         .btn-premium:active { transform: translateY(0px); }
     </style>
 </head>
-<body class="bg-gray-950 text-gray-100 h-screen w-screen flex flex-col text-xs bg-[url('https://images.unsplash.com/photo-1518091043644-c1d4457512c6?q=80&w=2831&auto=format&fit=crop')] bg-cover bg-center bg-no-repeat">
+<body class="bg-gray-950 text-gray-100 min-h-screen w-full flex flex-col text-xs bg-[url('https://images.unsplash.com/photo-1518091043644-c1d4457512c6?q=80&w=2831&auto=format&fit=crop')] bg-cover bg-center bg-no-repeat overflow-y-auto">
     
     <!-- Overlay Escuro -->
     <div class="fixed inset-0 bg-gray-950/90 backdrop-blur-sm pointer-events-none z-[-1]"></div>
 
-    <div id="app" v-cloak class="flex flex-col h-full w-full p-3 gap-3 max-w-[1800px] mx-auto z-10">
+    <div id="app" v-cloak class="flex flex-col min-h-screen w-full p-3 gap-3 max-w-[1800px] mx-auto z-10 pb-10">
         
         <!-- HEADER -->
         <header class="glass rounded-xl p-3 flex-shrink-0 flex justify-between items-center shadow-lg shadow-black/20">

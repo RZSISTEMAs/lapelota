@@ -9,7 +9,7 @@ Este projeto é uma modernização completa do sistema de gestão de peladas, tr
 - **Tema Glassmorphism**: Visual moderno com fundo escuro, painéis translúcidos e efeitos de neon.
 - **Scoreboard Digital**: Placar inspirado em estádios com fontes digitais.
 - **Animações Fluidas**: Transições suaves ao adicionar jogadores, sortear times e marcar gols.
-- **Responsividade**: Layout adaptado para diferentes tamanhos de tela.
+- **Responsividade Total**: Layout adaptável que funciona perfeitamente em computadores e celulares (`Mobile First`).
 
 ### ⚡ Funcionalidades
 
